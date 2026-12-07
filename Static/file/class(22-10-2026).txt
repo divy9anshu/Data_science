@@ -1,0 +1,121 @@
+Gaussian distribution:
+-as sd increases--->PDF wider 
+-x=0 -->peak of distribution=1/sqrt(2pi) 
+-as x increases---y decreases expoenentially and quadaratically 
+-AUC=0 
+-empirical properties of GD. 
+
+
+first moment :
+  mean 
+  median 
+  mode 
+second moment:
+  var 
+  sd 
+  range
+-how to check a distribution is a Gaussian?
+-there is no exact way to check it.
+1.distribution plot 
+2.skewness 
+3.kurtosis 
+4.Q-Q plot 
+5.boxplot 
+6.AD test 
+7.ks test etc.
+
+skewness:third moment in statsitics.
+-it tell that how far a distribution is from the symmetric. 
+ 1.symmetric distribution:
+   deviation will be same on both side(50%-50%) 
+ 2.left skewed distribution:
+   if the deviation is more on the left side then it will be 
+   a left skewed distribution 
+ 3.right skewed distribution:
+   if the divation is more on the right side then it will be 
+   a right skewed distribtion
+                    n
+   skewness= 1/n summation (x_bar-xi)**3 /  sd**3 
+                   i=1
+	sd->standard deviation 
+	x_bar--->mean 
+	xi------>data point 
+	x_bar-xi --->deviation 
+	 
+	1.skewness=0 --->Gaussian distribution-->bell shaped 
+	2.skewness>0 --->right skewed  distribution 
+	3.skewness<0 --->left skewed distribution .
+case1:
+    data=[1,2,3,4,5]
+	
+	xi      x_bar-xi     (x_bar-xi)**3 
+	
+	1       (3-1)=2          8
+	
+	2       (3-2)=1          1
+	
+	3       (3-3)=0          0
+	
+	4       (3-4)-1          -1
+	
+	5       (3-5)=-2         -8
+	   x_bar=(1+2+3+4+5)/5=3
+	     n 
+	   summation (x_bar-xi)**3 =0
+	    i=1
+	skewness=0 
+why for Gaussian disrinution skewness 0? 
+  we are having a term in a PDF -->-(meu-x)**2 
+  this term will give the symmetric curve. 
+  
+case2:[1,2,3,4,10] -->right skewed 
+   skewness=1.1384199576606167 >0 -->right skewed 
+   
+case3:
+    skewness=-1.1384199576606167<0 -->left skewed distribtion 
+	
+observations:
+1.why not squaring?
+  -squaring will not capture the directional information 
+  
+2.why cubing:
+  -it is capturing a directional information.
+  -for a symmetric distribution negative and postive will  
+   always get cancel 
+  -if we take a cube extreme value in the data is getting  
+  more highlighted.
+syntax:
+   import scipy.stats as stats 
+   stats.skew(data) 
+   
+Kurtosis:
+-how peaked the distribution is from the Gaussian distribution. 
+-kurtosis we called it as fourth moment. 
+                  n
+kurtosis = 1/n summation  (x-bar-xi)**4  /sd**4
+                 i=1
+				 
+-there are two types of kurtosis 
+  1.Normal kurtosis 
+  2.excess kurtosis /Fisher 
+  
+  fisher=True --->excess kurtosis 
+  fisher=False--->normal kurtosis 
+  
+  excess kurtosis=Normal kurtosis-3  
+  for  GD -->normal kurtosis =3 
+   
+  kurtosis=0 --->for Gaussian distribution 
+  kurtosis>0 --->the distribution is more peaked than the  
+                 GD 
+  kurtosis<0 --->the distribution is less peaked than the  
+                  GD.
+				  
+-if skewness=0 and kurtosis=0 this is the strong indication that  
+the distribution is a gaussian but not guaranteed.
+
+data---->standardization--->mean=0 ,sd=1  
+
+syntax:
+   import scipy.stats 
+   stats.kurtosis(data) 

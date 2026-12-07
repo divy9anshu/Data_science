@@ -1,0 +1,152 @@
+statistics:
+1.Descriptive stats 
+2.Inferential stats 
+
+1.Descriptive stats:
+-what is already happended with a data.
+-data---->amazon:
+   1.what is the avg sales of this months 
+   2.what is the average delivery time etc 
+statsiticals techniques in descriptive stats:
+  1.measures of ecntral tendencies 
+  2.measures of disperssion 
+  3.Data visualization etc 
+  
+2.Inferential stats:
+         population---->set of all the possible data points 
+		 
+		 sampling techniques 
+		 
+		 sample  
+-we are performing the analysis on sample based on the 
+inferences we are making a conclusion about the population.
+-inferential statistics techniques:
+1.Sampling and sampling distribution 
+2.CI 
+3.Boostarpping 
+4.Hypothesis testing etc  
+
+Measures of central tendencies:
+-First moment bussiness decesion. 
+ 1.Mean 
+ 2.Median 
+ 3.Mode 
+ 
+1.mean:
+-average---->simple-->arithmatic mean 
+ 1.Arithmatic mean--->stats 
+ 2.Geometric mean---> 
+ 3.harmonic mean--->F1 score 
+ 
+ mean= sum of all the observations/total number of observation 
+              n
+ mean=1/n summation xi 
+             i=1 
+population mean----->meu 
+smaple mean -------->x_bar  
+
+ex:CEO xyz company 
+  what is the average customer acquisition ?
+  what the aveage sales? 
+  what is avg profit? 
+  
+ex:
+ 1,2,3,4,5 
+ 
+ mean=(1+2+3+4+5)/5 =3 
+ 
+ 1,2,3,4,500 
+ 
+ mean=(1+2+3+4+500)/5=510/5=102 
+ outliers:it can be a out of range value.
+ -mean is getting influenced by the outliers.
+ smaple=heights of a people
+ heights={167cm,156cm,189cm,190,33.4cm-----} 
+   noise--->
+   observation error
+   genetic problem
+ mean is getting influenecd by the outlier. 
+2.median:
+-middle value 
+-if we have a outliers in data-->use meadian 
+-if we dont have a outlier in a data -->use mean
+procedure:
+1.sort a data in ascending order 
+2.if the number of data points are odd -->median=middle value 
+3.if the number of data points are even-->median=(m1+m2)/2 
+ex:
+   1,2,3,4,5 ---->median=3 
+   
+   1,2,3,4,5,18-->median(3+4)/2=3.5
+ 
+ex: 
+  data={1.2,1.3,1.4,5,6,7,8,9}
+  assume-->5,6,7,8,9-->outliers 
+  median=(5+6)/2=5.5 
+  median is also getting influenecd by outliers if the outliers 
+  are more than 50% of a data
+-Is mean and median are always teh correct analysis:
+ Fresher---->slected--->HR -->
+            can you tell the avg pacakge of company?
+			10LPA
+-ex:statsitician -->went to the forest for hunting 
+    person A              person B 
+	          lion 
+	
+mode:
+-maximum occurrence  values. 
+ex: 
+    survey-->how many people are happy after the marrige?
+	   p1------>happy 
+	   p2------>unhappy.
+	   p3------>neutral
+	   p4------>unhappy 
+	   p5------>happy .
+	   
+	   happy=2  ,unhappy=2,neutral=1 
+if there is a tie in mode:
+1.if the problem statement is belongs to the sentiment then 
+ keep both value as a mode 
+2.if not then keep any one as mode.
+
+ numerical data---->1.mean 
+                    2.median 
+ 
+ 
+ categorical data --->
+                    mode 
+					
+measures of disperssion:
+-second moment bussiness decesion: 
+ex: CEO xyz company 
+    
+	
+	US        India     unganda 
+-can you tell me last mpnth of sales varying?
+-if the data is uncertain we cannot get a correct prediction 
+-uncertainty is more-->variance in data will be more.
+1.variance 
+2.SD 
+3.range 
+
+distance of a point from the mean-->deviation  
+-how far a particular data point from the mean 
+                   n
+variance(x) =1/n summation (meu-x)**2 
+                   i=1
+why we are taking a square?
+1.we dont required a direction information 
+2.distance cannot be negative 
+variance is alaways giving he large value
+to to scale down the value and scale down the measurement 
+we are taking squareroot of variance--->SD 
+
+SD-->squreroot of variance. 
+
+vrainace is getting influenced by outliers? 
+yes
+
+sd is getting influeneced by outliers?
+yes 
+
+ 

@@ -1,0 +1,226 @@
+discrete probability distribution:
+-discrete random variable->takes discrete outcomes. 
+-distribution function---->PMF--->probability mass function. 
+1.discrete uniform distribution 
+2.Bernaullis distribution 
+3.Binomial distribution
+
+
+Bernaullis distribution:
+-it is a discrte probability distribution where we are having  
+only two possible outcomes.
+-either the success or failure.
+let 
+    P--->probability of success 
+	(1-p)--->probability of failure  
+
+ex:
+   Tossing a coin and getting a head
+   X=gettting a head ---->P(Success) 
+    =getting a tail------>P(failure) 
+let 
+    x=1---->success ---->getting head
+	x=0---->Failure ---->getting tail
+    P(x=1)=probability of success=p 
+    P(x=0)=probability of failure=1-p	
+	    x     p(x) 
+		1      p 
+		0    (1-p) 
+		
+	X~Beranaulis(p) 
+	    p-->probability of success. 
+		                         n
+	mean=expected_value=E(X)=summation xi*P(xi) 
+	                            i=1
+								
+	    xi     p(xi) 
+		1      p 
+		0    (1-p) 
+		
+	mean= 1*p+0*(1-p) 
+	    =p+0 
+		=p
+		
+	variance(x)=E(x^2)-(E(x))^2
+	           =p(1-p) 
+			   
+	sd(x)=sqrt(p*(1-p)) 
+	
+dataset------->Dn 
+        where n=no of data points --->row/observation 
+		target=Diabetic/non diabetic 
+		  Diabetic=1
+		  non diabetic=0
+		
+		
+	f1  f2  f3  f4 --------target
+ o1                          1/0 
+ o2                          1/0 
+ o3                          1/0 
+ 
+ 
+ 
+ on                          1/0
+ 
+ let x--->diabetic---->1 
+    (1-x)->non diabetic --->0 
+	each observation is a beranullis event 
+	  x--->1/0 
+	  P(success)=1=diabetic 
+	  P(failure)=0=non dibaetic 
+	  X~benaullis(P)
+
+ex:Iris dataset 
+    SL    SW    PL    PW    species 
+ o1                         setosa/virginica/versicolor 
+
+
+ let 
+     x-->setosa 
+	 (1-x)-->not setosa 
+	predict-->setosa/not 
+	P(success)=setosa 
+	P(failure)=not setosa. 
+	
+3.Binomial distribution:
+-collection of bernauulis trial forms a binomial 
+distribution.
+ex:
+  tossing a coin four times what is the probability of getting 
+  3 heads?
+  
+       _  _  _  _ 
+	   T1 T2 T3 T4 
+	  T1--->H/T 
+	  T2--->H/T 
+	  T3--->H/T 
+	  T4--->H/T 
+	  each toss a a benaullis event. 
+	  
+	let probability of success=p 
+	    probability of failure=(1-p) 
+		n-->no of trial 
+		r-->favorable 
+		
+    nCr * (p)^r *(1-p)^(n-r) 
+	
+			
+ f1  f2  f3  f4 --------target
+ o1                          1/0 
+ o2                          1/0 
+ o3                          1/0 
+ 
+ 
+ 
+ on                          1/0
+ 
+ target--->binomial 
+ n=100 
+ r=50
+ p=diabetic 
+ (1-p)=non diabetic 
+  100C50 *(1/2)^50 *(1/2)^50
+  
+Confidence Interval:
+let 
+  X--->continuous random variable. 
+  X~any distribution(meu,sd) 
+  X-->heights of a student in a class. 
+  can you estimate a population mean of X?
+  yes
+                        n
+  X=sample=X_bar=1/n summation xi
+                       i=1
+	as we increase a sample size the sample mean is 
+	going closer and closer towards the population. 
+	as we increse a sample continuosly at one point of  
+	time we can say that sample mean is approximately 
+	equals to population.
+	x_bar==meu --->point estimation.
+take a mean of sample that will the approximate estimation 
+of population mean-->
+
+X-->180,182,168,169,189,190,192,194,184,188,174,176
+
+mean(X)=x_bar=182.17cm   using point estimation 
+   population mean=182.17cm  
+   
+instead of this:
+ meu is lies in [170,185] with 95% probability
+ I think ,i am 95% confident that the meu is lies in between 
+ [170,185]
+ 
+ meu-->we want estimate 
+ [170,185]-->interval 
+ 95%-------->confidence
+Therotical methods:
+CI for underlying distribution:
+ let X-->continuous random variable 
+  X----->heights of a student in a class 
+  X-->180,182,168,169,189,190,192,194,184,188,174,176
+  X~GD(meu,sd) estimate a 95% CI of population mean 
+  epirical properties of GD
+  
+  meu is lies [meu-2*sd,meu+2*sd)with 95% CI 
+              [meu-sd,meu+sd] with 68% CI 
+			  [meu-3*sd,meu+3*sd) with 99% CI 
+			  
+ can you estimate a mean with 90% CI 
+                              80% CI 
+							  75% CI etc
+	to calculate this we can use normal distribution table.
+	
+let 
+    X--->continuous random variable 
+	X~any distribution -->we dont kno distribution 
+	distribution parameters are meu and SD 
+	can you estimate a population mean for 95% CI 
+case1:
+     X~any distribution -->we dont kno distribution 
+	 distribution parameters are meu and SD 
+	 somehow you got to know about sd=5cm 
+	 sd is known
+	 can you estimate a population mean for 95% CI 
+	 yes 
+	 CLT
+	  X_bar=[x1_bar,x2_bar---xn_bar] 
+	  X_bar~GD(meu,sd) 
+	        meu-->population mean -->mean(X_bar)=meu 
+			sd--->population sd=5cm 
+	  we can use empirical properties of GD 
+	  meu lies between [meu-2*(5/sqrt(ss)),meu+2*(sd/sqrt(ss))] 
+	  with 95% CI 
+	  
+case2:
+    X~any distribution -->we dont kno distribution 
+	 distribution parameters are meu and SD 
+	 we dont know  a SD 
+	 we cant apply a CLT
+     can you estimate a population mean for 95% CI 
+	 yes  
+    we can estimate with the help of student T distribution.
+     X~student Ts distribution(degree of freedom)	
+these are all therotical approaches:
+    estimate a SD of population with 95% CI 
+	estimate a median of population with 95% CI 
+	estimate a 90th percentile of population with 95% CI 
+we required one programatic methods to solve this.
+modern statsitics-->computer science
+    -->empirical bootstrapping.
+	 
+	  
+      
+              
+
+ 
+ 
+
+  
+   
+	
+	
+		
+	
+	      
+	
+ 

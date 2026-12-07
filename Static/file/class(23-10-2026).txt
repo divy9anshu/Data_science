@@ -1,0 +1,87 @@
+for Gaussian distribution:
+ skewness=0 
+ kurtosis=0 (excess-kurtosis) 
+properties of GD:
+1.sd increases-->PDF wider
+2.at x=0 peak=1/sqrt(2*pi)
+3.as x increases PDF decreases exponential and quadaraticaly
+4.empirical properties of GD 
+  1st range of SD --->68.2% 
+  2nd range of SD --->95.6% 
+  3rd range of SD---->99.7%
+5.AUC=1 
+
+let X is a continuous random variable
+    X~GD(mean,sd)-->X folows the empirical properties 
+
+X~salary of people in a city
+X~any(mean,sd)/non gaussian distribution 
+can you tell:
+ (meu-sig) to (meu+sig) 
+ 
+ (meu-2*sig) to (meu+2*sig) 
+ 
+ (meu-1.5*sig) to (meu+1.5*sig) 
+ 
+ chebyshevs inequality
+ let X~any/NGD(mean,sd) then 
+ 
+ (meu-k*sig)<X<=(meu+k*sig)>1-1/k**2 
+ 
+X-salary:
+  mean=60000
+  sd=10000 
+what % of a point lies in 2nd range of SD 
+k=2
+(60000-2*10000)<X<=(60000+2*10000)> 3/4
+
+ (40000)<X<=80000 >0.75 
+atleast 75% of people in the city are having a salary 
+range from 40000 to 80000
+
+k=1.5
+
+sampling distribution of a sample mean:
+let X is any continuous RV 
+  X-->Non Gaussian (mean,sd) 
+  X--->[x1,x2,x3,x4---------xn]
+  randomly select m samples from X 
+  sample_size>=30 
+  
+ s1------>30 points--------->x1_bar 
+ s2------>30 points--------->x2_bar 
+ 
+ 
+ 
+ sm------>30 points--------->xm_bar
+
+this 
+x1_bar,x2_bar,x3_bar---------xm_bar 
+this will follows some distribution that distribution 
+we called it as sampling distribution of a sample 
+mean.
+
+Central limit therom:
+let X~ any distribution(mean,sd)
+   constraints-->mean and SD must be finite.
+-we can apply CLT only when the mean and SD is finite 
+otherwise we cant apply. 
+X--->[x1,x2,x3,x4---------xn]
+ randomly select the m samples from n datapoints of x 
+ sample_size>=30 ---(Thumb rule)-->statistician
+ s1------->sample_size=30------>x1_bar 
+ s2------->sample_Size=30------>x2_bar 
+ 
+ 
+ sm ------>sample_size=30------>xm_bar 
+ 
+ 
+ x1_bar,x2_bar-----xm_bar --->sampling distribution 
+ of a sample mean will follows gaussian distribution 
+ where the mean of this distribution is same as 
+ population and sd if sd of population divided by 
+ sqrt(sample_size) 
+   
+ 
+ 
+ 

@@ -1,0 +1,32 @@
+Bivariate analysis:
+-performing the analysis on two column.
+1.scatter plot:
+-it is used when we are having a two numerical variables.
+-it is used to find the relationship between the  
+two variables.
+let X and Y  
+-
+2.Boxplot:
+-we will draw a box plot when one variable is a categporical 
+and other variable will be a numerical .
+-we can use boxplot for univariate as well as bivariate  
+analysis.
+-we will get a box type structure so we called it  
+as boxplot.
+-it used to detect a outliers.
+-it is also giving information about data in a  
+percentile. 
+=points below and above the whiskers will be consider 
+as outliers.
+  value<Q1-1.5*IQR ---->
+  value>Q3+1.5*IQR-----> 
+  
+  IQR=75th percentile -25th percentile 
+  
+1.we can check a distribution.
+  by looking at the median we will get to know its 
+  symmetric or not 
+2.verticle line will give the information in 
+ percentile but horizontal line dont have any  
+ significanace.
+  

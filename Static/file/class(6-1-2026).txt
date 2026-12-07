@@ -1,0 +1,80 @@
+Log Normal distribution:
+-it is a continuous probability distribution with a distribution 
+parameter mean and sd. having a heavy tail pdf
+observation:
+-as a SD varies the PDF is getting changed.
+-as a SD increases the PDF tail is becoming thicker .
+
+application:
+1.length of the comment posted on the internet forum follows 
+log normal distribution.
+  -there are maximum comment whose length is minimum 
+  -there are minimum comment whose length is minimum.
+  
+2.dwell time on specific article follows the log normal  
+  distribution.
+  dwell time-->time spend on the particular article. 
+  
+let X is any continuous random variable.
+
+ if  X~log normal(mean,sd) 
+       definately log(X)~GD
+	   
+how to check a distribution is a log normal:
+  X--->check log normal or not 
+  
+  log(X)--->QQ plot
+  
+  X-->[x1,x2,x3,x4-----------xn] ---->log normal
+  
+  
+  Log(X)-->[log(x1),log(x2),log(x3)-----log(xn)]--->GD
+  
+pareto distribution:
+-if the distribution follows a power law then we called it  
+as the pareto distribution.
+-pareto occurs lots in nature.
+-The Pareto principle or "80:20 rule" stating that 
+80% of outcomes are due to 20% of causes 
+was named in honour of Pareto
+-pareto distribution is a continuous probability distribution 
+with distribution parameter (Xm,alpha) and it follows the  
+power law.
+   Xm--->mean 
+   alpha-->sd
+-we cannot apply CLT on pareto distribution.
+-based on the alpha value only the PDF is getting change.
+-As alpha value increases the PDF tail is becoming thiner 
+-xm=1 and alpha-->inf then we will get a function that function 
+we called it as dirac delta function.
+
+X-->log normal ------>convert------>Gaussian 
+            apply LOg(x) 
+			
+pareto distribution--------->Gaussian 
+
+1.exponential distribution 
+2.chi square distribution 
+3.gamam distribution 
+4.beta distribution etc
+-we are having a power transformation to convert any distribution 
+into gaussian. 
+  pareto--------------->Gaussian 
+       Boxcox transformation.
+let 
+   X~pareto(Xm,alpha) 
+   Xi----->[x1,x2,x3,---------xn] ---.pareto
+   
+   Yi----->[y1,y2,y3---------yn]----->Gassian 
+   
+   x1----->y1 
+   x2----->y2 
+   
+   xn----->yn 
+   
+   
+   xi  ------->(xi^lambda-1)/lambda     when lambda!=0 
+       ------->log(x)  -       when lambda==0 
+	-when lambda ==0 then xi follows the log normal distribution. 
+
+ transform_data,lambda=stats.boxcox(data)

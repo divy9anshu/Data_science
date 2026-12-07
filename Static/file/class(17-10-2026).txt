@@ -1,0 +1,71 @@
+Random variable:
+-random variable is a  function--->map
+ex:tossing a coin twice getting x heads 
+SS={HH,HT,TH,TT}
+X->no of heads 
+  X=0 -->0 heads 
+  X=1--->1 heads 
+  X=2--->2 heads  
+-based on the value RV is taking its classified into two types:
+ 1.discrete random variable :
+    x=2,3,4,5-----
+ 2.continuous random variable:
+    x=2.3,5.6-------
+distribution function:
+ SS--->real value--->probability  
+ 
+ Dicsrte RV--->probability mass function -->PMF 
+ continuous RV --->probability density function--->PDF
+ 
+continuous probability distribution:
+Gaussian distribution:
+-every distribution is having a distribution parameters 
+-let X is any continuous random variable 
+  X~GD(mean,sd) 
+-it is continuous probability distribution with a distribution 
+parameter mean and sd and its PDF is symmetric about the mean 
+(Bellshaped)
+-if the distribution is a Gaussian -->definately the PDF 
+will be bellshaped.
+-every bellshaped is not a gaussian.
+observations:
+1.As the sd increases the PDF of  a gaussian becoming wider.
+2.
+  PDF-->f(x) =(1/sqrt(2*pi)*sig) * e^((-(meu-x)**2)/2*sig**2) 
+    
+  sig---->sd 
+  meu---->mean 
+  e------>euler number 
+  x------>datapoint 
+
+ let us assume meu=0 sd=1
+  
+case1: x=0 ---->y=1 -->peak of a distribution-->1/sqrt(2*pi) 
+       x=1----->y=0.36787944117 
+       x=2----->y=0.13533528323 
+       x=3----->y=0.04978706836 
+as x value increases-->y -decreases exponential with a quadartiaclly.
+
+-X~GD(maen,sd)-->the it also follows the empirical properties 
+of GD
+(meu-sig) to (meu+sig)-->1st range of SD--->68.2%  
+(meu-2*sig) to (meu+2*sig)-->2nd range of SD-->95.4% 
+(meu-3*sig) to (meu+3*sig)--->3rd range of SD-->99.7%
+
+X~salary of a people in a city 
+ X~GD(mean,sd) 
+ mean=50000,sd=10000
+ 
+ (meu-2*sig) to (meu+2*sig) 
+ 
+ (50000-2*10000) to (50000+2*10000) 
+  [30000,70000]-->95.4%
+-if the distribution is a Gaussian the CDF will give the best result .
+erf(0)=0
+erf(-inf)=-1 
+erf(+inf)=+1 
+
+price------>acsending order -->sort 
+
+
+ 

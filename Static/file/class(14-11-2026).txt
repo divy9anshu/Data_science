@@ -1,0 +1,121 @@
+let X--->continuous RV 
+    X~any distribution 
+	distribution parameters-->meu and sd 
+task:estimate a population for 95% CI:
+ case1:sd known .
+       1.CLT 
+	   2.empirical properties of GD
+ case2:sd not known
+       1.student T's distribution.
+	   instead of estimating meu with 95% CI 
+	   
+	   1.estimate a SD range for 90% cI 
+	   2.estimate a median range for 95% 
+	   3.estimate 90th percentile range for 95% CI 
+to solve this type of problem we are having a modern 
+computer science based technique.
+Empirical Bootstrapping:
+-it is technique for CI 
+-it is a non parametric techniques.
+-we dont required any parameters like sd ,mean etc.
+
+let X ----->continuous random variable 
+    X~any distribution. 
+	
+	X---->x1,x2,x3,x4--------x10    n=10 
+	form this we will randomly sampled 5 data points.
+	U(1,10) as per uniform distribution. 
+Task:estimate a median range for 95% CI 
+   k=1000 
+   s1----->x1,x3,x7,x8,x9 ------->m1 
+   s2----->---------------------->m2
+   s3----->---------------------->m3
+   
+   
+   
+   sk=1000------------------------->mk=1000
+   
+   m1,m2,m3-------------------m1000 --->medians of all samples 
+   sort all the medians in ascending order 
+   m1<=m2<=m3 -----------------<=m1000 
+   m1,m2,m3-------------------m1000
+   
+      m25           m975
+	  
+	  m25--->2.5 perecentile 
+	  m975--->97.5 percentile 
+	  sampling with a repetation.
+	  95% CI--->[m25,m975] 
+	  
+	LL=100*(c/2) 
+	UL=(1-(c/2)*100
+Hypothesis Testing:
+let X and Y are two continuous random variable.
+   X-->heights of a student in class1 
+   Y-->heights of a stuednt in class 2 
+   
+   class1          class2 
+    174             168 
+	158             192 
+	
+	
+	
+	
+	158             160 ---->n observations.
+-Is there any difference in the heights of a student of class1 
+and class2?
+  meu1-->avg height of a student in class1 
+  meu2-->avg height of a student in class2 
+  meu1-meu2==0 -->there is no diff in heights
+  meu1-meu2!=0--->there is a diff 
+-draw a PDF for both.
+-Is there any significant way to quantify this.
+ Hypothesis testing.
+ 
+ ex1:
+     person--->fever 
+	       --->took a vitamic C tablet 
+		   --->person fever got recover
+		
+ ex2:
+     person--->local -->Hyderbad--->drinks too much 
+	       --->all telagana people drinks too much
+-Hypothesis testing uses a proof by contradition
+ question:
+     PT sqrt(2) is irrational number 
+	 let us prove this indirectly 
+	 assume:
+	    sqrt(2) is a rational number.
+	rational number--->we can write a number in a/b form 
+	    there is only one common factor 1 
+		
+
+	 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	  
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+

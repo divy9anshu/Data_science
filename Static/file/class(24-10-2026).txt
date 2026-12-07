@@ -1,0 +1,102 @@
+How to check a distribution is a Gaussian?
+1.distplot() 
+2.skewness=0 
+3.kurtosis=0
+4.Q-Q plot 
+5.KS test 
+6.AD test
+
+Q-Q plot(Quantile-Quantile plot):
+Let X is any continuous random variable
+
+Is X is Gaussian or not?
+
+X----->x1,x2,x3,------------x1000 -->observation 
+
+1.sort all the values of x in ascending order.
+2.find out the percentile 
+  1st,2nd ------------>100th percentile  
+
+sorted data:
+  x1,x2,x3,------------x1000--->1000 datapoints
+  
+pecentile:
+   x10,x20 -----------x10000---->100 data points
+   
+step2:
+    Y~continuous random variable 
+	Y~GD(mean,sd) 
+	Y={y1,y2,y3--------------y500}-->500 datapoints
+1.sort all the values of x in ascending order.
+2.find out the percentile
+ sorted data:
+    y1,y2,y3--------------y500--->500 datapoints
+ precentile:
+    y5,y10----------------y500--->100 datapoints  
+
+plot the graph between y-percentile and x-percentile
+
+y5,y10----------------y500--->therotical value 
+                          --->GD values 
+						  
+x10,x20 -----------x10000--->observed value 
+
+
+x-axis -->Y 
+y-axis--->X 
+
+after drawing a plot between X and Y if almost all 
+the points are lies on the straight line then we can  
+say that X and Y are having a same distribution 
+
+Y--GD --->X~GD .
+1.check a distribution is a Gaussian or not 
+2.Two random variables are having a Same distribution or  
+not.
+
+syntax:
+   import scipy.stats as stats 
+   stats.probplot(data,dist="norm",plot=plt) 
+-as a sample size is getting increases Q_Q plot  
+will give a better result.
+-if the sample size is small it shard to interpret 
+a QQ plot.
+
+Data visualization:
+-it is techniques to understand a data in visual way.
+-it will give the better understanding of a data. 
+-we are having two core data visualization library:
+1.matplotlib:
+-it is core visualization librray in python.
+-matplotlib contains a sub module-->pyplot(same as  
+matlab graph module).
+syntax:
+    import matplotlib.pyplot as plt
+	 import----->keyword 
+	 matplotlib-->library 
+	 pyplot----->submodule
+	 plt---->alias
+	 
+	 
+2.seaborn:
+-seaborn is build on the top of matplotlib.
+-matplotlib is a kind of abstraction to the seaborn.
+-whatever we can do in matplotlib same thing we can also  
+do in seaborn in better way.
+syntax:
+    import seaborn as sns 
+	
+dataset------->ML 
+       -supervised ML:
+	     1.regression --->predicting a real value
+		 2.classification-->predicting a category
+key:alawys take a target column into a consideration.
+
+1.Line plot:
+-it is used when two columns are numericals
+-it is used find the relationship between the 
+ columns 
+
+						  
+
+	

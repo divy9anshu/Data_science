@@ -1,0 +1,93 @@
+-Pcc works very good when the relationship is linear.
+-if the relationship is non linear the pcc works worst.
+-to solve this problem we are having spearman rank correlation. 
+
+spearman rank correlation:
+-this will work very good even though the relationship is  
+non linear
+1.strictly monotonically increasing graph 
+  for all xi ---->xi+1>xi 
+  for all yi ---->yi+1>yi
+
+2.monotonically increasing graph 
+  for all xi ---->xi+1>=xi 
+  for all yi ---->yi+1>=yi
+
+
+3.strictly monotonically decreasing graph 
+  for all xi ---->xi+1<xi 
+  for all yi ---->yi+1<yi
+
+4.monotonically decreasing graph 
+  for all xi ---->xi+1<=xi 
+  for all yi ---->yi+1<=yi 
+  
+let X and Y are two random variables:
+X(heights in cm)    Y(weights in kg) 
+
+   168                    60 
+   174                    58 
+   180                    74 
+   184                    55 
+   190                    80 
+   155                    65
+   
+ PCC=cov(X,Y)/sd(X)*sd(Y) 
+ 
+ instead of finding the PCC of X and Y find the PCC of  
+ rank(X) and rank(Y) 
+ 
+ rank(X)-->sort a data in asecnding order and giv numbering
+rank(Y)---> sort a data in asecnding order and giv numbering 
+
+rank(x) --->155,168,174,180,184,190 
+             1   2   3   4   5   6 
+rank(y)---->55,58,60,65,74,80 
+             1 2  3   4  5  6
+ 
+ X(heights in cm)    Y(weights in kg)   rank(x)     rank(y)
+
+   168                    60               2          3
+   174                    58               3          2 
+   180                    74               4          5 
+   184                    55               5          1 
+   190                    80               6          6
+   155                    65               1          4 
+   
+  PCC(rank(X),rank(Y)) = cov(rank(X),rank(Y))/sd(rank(X)*sd(rank(Y)) 
+  =sperman rank correlation 
+  
+     (2,3),(3,2),(4,5),(5,1)----->
+-sperman will not take care about actual X and Y ,it giving  
+the relationship based on rank.
+-if PCC>sperman -->it can be a linear relationship. 
+-if PCC<sperman--->it can be a non linear relationship
+-spearman is more robust to the outlier compare to the PCC.
+
+-correlation doesnt imply the caustion:
+  x cause y 
+  y causes x
+  applied mathematics-->causal model--->
+  causal LLM
+-applications of correlation:
+1.salary of a person is correlated to the squarefeet house 
+  if the salary is more--->size of the hoouse is more  
+                           in terms of squarefeet. 
+	broker---->ask them to fill a form 
+	        --->salary ----> 
+			
+2.no of years of education is correlated to the income.
+      16 years 
+	  18yeras 
+	  23 years  
+	employee --->ducational ministry  
+3.dosage of drugs are correlated to the blood pressure.
+   1mg 
+   2mg 
+   100mg
+4.amazon 
+  no of hours customer spend on the site is correlated to the 
+  money investing on amazon product
+  
+
+ 

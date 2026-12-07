@@ -1,0 +1,95 @@
+Uniform distribution:
+-unifrom distribution is that kind of distribution where the  
+each evenet is equaly likely.(equiprobable) 
+-chances of occurrence of each event is same.
+ ex: np.random.rand() -->uniform distribution
+     np.random.randn()--->SND-->meu=0,sd=1 
+-whenever we are generating any random numbers that follows the  
+uniform distribution.
+
+ex:   Dn--->1000 --->datapoints/rows 
+ we split a dataset into two parts randomly 
+     Dtrain---->Training-->70% 
+	 Dtest----->Testing--->30% 
+if we take any point from Dn each points is having a probability 
+70% to goes into the DTrain and 30% goes into Dtest
+-every point is having a same probability of 0.7 to goes into 
+DTrain 
+-every point is having a same probability of 0.3 to goes into 
+DTest
+
+ex:Task-->
+   Iris dataset--->150 datapoints/rows 
+   select a Random sample of size=30 from 150 points 
+   
+   DS=150 
+   SS=30 
+   Prob=30/150=0.2--->20% 
+-we are having a two types of uniform distribution:
+1.Discrete uniform distribution 
+2.Continuous uniform distribution
+
+
+1.Discrete uniform distribution:
+-discrete uniform distribution is that kind of distribute 
+where each event is having finite number of outcomes and  
+each event is equiprobable.
+X-->RV-->discrete random variables.
+ex:
+  rolling a dice 
+  X->getting a number 
+  P(X=1)=1/6
+  P(X=2)=1/6 
+  P(X=3)=1/6
+  
+  P(X=6)=1/6
+  
+ex:rolling a dice:
+   ss={1,2,3,4,5,6} -->|SS|=6 
+   prime={2,3,5} -->|SS|=3
+   P(x=2) =1/3
+   P(x=3)=1/3
+   P(x=5)=1/3  is is follows a uniform distribution? 
+   ans-->NO
+RV------>discrete random variable.
+  ------>distribution function--->PMF-->probability mass function. 
+let X is discrete random variable 
+   X~uniform(a,b) 
+      distribution parameters--->a-->low 
+	                         --->b-->high 
+    [a,b]--->close interval
+	     --->a,b and intermediate value between a and b also
+	(a,b)--->excluding a and b onlt taking intemediate value. 
+	
+    a,a+1,a+2,a+3----------b-1,b  
+ex:rolling a dice:
+   ss={1,2,3,4,5,6} 
+   a=1
+   b=6 
+   n=no of possible outcomes=b-a+1 
+   n=6-1+1=6
+
+PMF-->probability mass function.-->1/n 
+
+Mean=E(x)=(a+b)/2 
+
+variance=
+
+continuous uniform distribution:
+-continuous uniform distribution is that kind of distribute 
+where each event is having infinite number of outcomes and  
+each event is equiprobable. 
+-X-->continuous random variable 
+  X~uniform(a,b) 
+  
+PDF--->probability density function. 
+  PDF=1/(b-a) 
+  
+  f(x) =  1/(b-a)  for a<=x<=b 
+       = 0 
+  mean=(a+b)/2 
+how to check a distribution is uniform?
+-QQ plot 
+
+-if the size of a sample is getting decreases its hard to 
+interpret a QQ plot.

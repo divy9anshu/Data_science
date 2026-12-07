@@ -1,0 +1,93 @@
+let 
+X-->any continuous random variable 
+ -->X~lognormal(meu,sd) 
+    definately log(X)~GD
+
+pareto distribution 
+exponential distribution 
+logistic distribution 
+weibull distribution 
+gamma distribution 
+these are all non gaussian distribution.
+
+Non Gaussian ---------->Gaussian distribution 
+           power transformation
+
+Boxcox transformation:
+
+pareto distribution----------->Gaussian 
+                    convert 
+					
+let 
+   X~pareto distribution(Xm,alpha) 
+   X--->[x1,x2,x3,----------xn] 
+   
+   Y~GD 
+   Y--->[y1,y2,y3-----------yn] 
+   
+   x1--->boxcox(x1)---->y1 
+   x2--->boxcox(x2)---->y2 
+   
+   
+   xn--->boxcox(xn)---->yn 
+   
+   
+   yi =    xi^(lambda)-1 /lambda       xi!=0 
+      =    log(xi)            xi==0 
+   when xi==0 X folows a lognormal distribution.
+   
+stats.boxcox(xi) --->it returns two values:
+   1.transformed value  (appx gaussian values) 
+   2.lambda 
+   
+Applications of Non-Gaussian Distribution:
+1.Uniform distribution 
+2.pareto distribution 
+3.lognormal distribution 
+4.gamma distribution etc .
+
+distributions are nothing but therotical models it tells us 
+how the random variable behaves.
+
+ex:
+  construction of dams:
+    assume--->you are civil engineer. 
+	Questions-->
+	  what is the height of a dam? 
+	  what will be the depth of the dam? 
+-heigth of the dam is depends on the rainfall in that region.
+-what is the maximum rainfall in that region in a singe day.
+data: 50 years .
+    200 data points------->
+        5cm 
+        8cm 
+        15cm 
+
+       20cm 
+
+ till now---->20cm is max rainfall in that region ina single  
+day.
+   let X will be a random variable 
+   X--->the maximum rainfall in that region in a singe day 
+   
+   P(X>=20cm)=1/200 =0.005 --->
+   will you trust on this?--->cant say... 
+  data--->try to fit this data into any distribution. 
+        Gaussian  --->no 
+		log normal--->no 
+		pareto ------>no 
+		uniform ----->no 
+		weibull ---->yes 
+  we try convert this weillbull non gaussian to gaussian  
+  distribution. 
+   once we converted it to gausian 
+    we will construct a CDF 
+	P(X>=20cm)=1-P(X<20cm) 
+	   after constructing a CDF of this we will get proper 
+	   probability value for analysis.
+	
+Discrete probability distribution:
+1.discrete uniform distribution 
+2.Bernaullis distribution 
+3.binomial distribution. 
+	

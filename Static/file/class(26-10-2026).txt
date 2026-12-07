@@ -1,0 +1,65 @@
+Exploratory data analysis:(EDA) 
+-why we called it as exploratory?
+-becoz we dont know anything about the dataset before 
+doing the analysis.
+-we are using 2D ,3D plotting along with statstical 
+techniques and the mathematics(Linear algebra).
+-there are three types of EDA:
+ 1.univariate analysis:
+ -when we doing analysis on single column
+ 2.Bivariate analysis: 
+ -when we are performing the analysis on two columns
+ 3.multivariate analysis:
+ -when we are perfoming the analysis on more than two  
+ columns.
+ 
+ problem statement:
+ 1.Regression 
+ 2.classification 
+ 
+ df.describe()-->only works on numerical columns 
+             --->it gives a all descriptive stats 
+			     measures.
+Balanced Vs Imbalanced dataset:
+-In real time we will never get a balanced dataset. 
+-ex: rare diasese:cancer
+-all the real time data is naturally imbalanced.
+-if the dataset is imbalaced there is multiple 
+techniques to make it balance:
+  1.undersampling 
+  2.oversampling
+  3.class weight techniques 
+  4.SMOTE
+  5.use a right evaluation metric.
+  6.VAE etc .
+  
+sns.distplot():
+-distribution plot we cale dit as therotical PDF.
+-it is a combination of histogram and KDE(kernel 
+density estimation) 
+ex:
+  age_data=[7,8,23,10,15,17,19,22,24,27,29,30,34,38,35,
+            40,44,47,48] 
+   histogram:
+    X-axis --->bins-->iterval-->range 
+	 -------->by default the bins are decided by  
+	    matplotlib and seaborn 
+
+
+    5-20 ---------> count
+	21-30 -------->
+	31-40 -------->
+	41-50--------->
+smoothing curve on the histogram we called it as 
+KDE.
+
+np.median() 
+
+np.percentile(data,90)
+
+np.std()
+
+
+
+
+  

@@ -1,0 +1,138 @@
+Relationship between the Random variables:
+let X and Y are two continuous random variables 
+ X--->heights of a student in class(cm) 
+ Y--->weights of a student in class(kg) 
+-we are not collecting a sample idependently 
+       X(heights)     Y(weights) 
+	   
+    s1  160cm           58kg 
+	s2  166cm           60kg 
+	s3  184cm           59kg 
+	s4  190cm           80kg 
+	s5  168cm           74kg 
+	s6  172cm           78kg 
+	
+	
+	sn  ---------------------
+-Is there any way to measure or quantiy this relationship 
+between X and Y? 
+or 
+-how to find a relationship between X and Y? 
+Realtionship:
+        1.As X increases---->Y also increases 
+		2.As X decreses----->Y also decreases 
+		3.As X increases---->Y decreases 
+		4.As X decreases----->Y increases  
+-we are having a three measures in statsitics to quatify this 
+relationship:
+1.covariance 
+2.pearson coefficient of correlation(PCC) 
+3.spearman rank correlation
+
+1.covariance:
+-it is finding a relatinship between X and y based on how 
+ X and Y is moving.
+-covariance is having relation with a varaince.
+               n
+cov(x,y)=1/n summation (xi-meu(x))*(yi-meu(y))
+              i=1
+			  for all xi and yi 
+	n=no of data points 
+	xi---->
+	yi---->
+	meu(x)--->mean of x 
+	meu(y)--->mean of y 
+cov(x,y)>0 --->positive relationship 
+cov(x,y)<0---->negative relationship 
+cov(x,y)=0----->no relationship.
+
+   X---->attention a boy is giving to girl 
+   Y---->girls happiness 
+   
+          X          Y 
+		  1          2 
+		  2          4
+		  
+-X increases ---->Y also increases 
+-X decreases ---->Y also decreases ---->positive relationship 
+  
+         X         Y 
+		 5         1
+		 
+		 1         5 
+-X increases--->y decreases 
+-X decreases --->y incraesse --->negative relationship 
+case1:x increase--->y increases 
+               n
+cov(x,y)=1/n summation (xi-meu(x))*(yi-meu(y))
+              i=1
+			  for all xi and yi  
+  1.xi>meu(x)  yi>meu(y) 			  
+  cov(x1,y1)=  (xi-meu(x))*(yi-meu(y)) 
+                  +ve          +ve  ----->+ve  -->250
+				  
+  2.xi<meu(x)  yi<meu(y) 
+   
+   cov(x2,y2)=  (-ve) * (-ve) ----------->+ve --->250 
+   
+  3.xi<meu(x)  yi>meu(y) 
+  
+   cov(x3,y3)= (-ve)*(+ve) ------------->-ve 
+   
+  4.xi>meu(x)  yi<meu(y) 
+  
+   cov(x4,y4) -->(+ve)*(-ve) ----------->-ve 
+   
+cov(x,x)=var(x) 
+cov(y,y)=var(y) 
+
+
+problems:
+
+1.cov(x,y)=25 
+  cov(x,y)=250 
+  covariance is telling both are positive 
+  covariance is not at all able to capture how much positive 
+  and how much negative it is  
+  
+2.Cov(x,y)=250 -->it is ahrd to interprest 
+ becoz there is no scale in variance.
+ 
+3.let X and Y 
+   X-->heights in cm 
+   Y--->weights in kg 
+  on a same dataset --->chnage the measures 
+   X'--->heghts in feet 
+   Y'--->weights in lbs 
+   
+   Cov(X,Y)!=Cov(X',Y') 
+  if the measures are getting change the covariance value  
+  is also getting change. 
+4.let x and y are variable 
+    y=x^2 -->cov(x,y) it can be zero 
+  covarience will not work good when the relationship i s 
+  not a linear.
+  
+-to solve this problem upto some extent we are having pearson 
+coefficient of correlation. 
+
+2.pearson coefficient of correlation(PCC):
+-it is represented by rho (density function) 
+-rho(pcc) value is always lies in between -1 to +1 
+ rho>0 --->postive relationship 
+ rho<0---->negative realationship 
+ rho=0 --->no relationship 
+ 
+ pcc(x,y) = cov(x,y)/sd(x)*sd(y) 
+-pcc will works very good when the reationship is linear .
+-SD will captures the variability(spread) 
+-if the spread is more--->PCC value less 
+-thats a reason we divided a covariance with a sd .
+-pcc wont care about the slope.
+-if the relationship is getting non linear PCC value is going  
+closer to the 0 
+-this is problem with a PCC 
+-to solve this problem we are having a spearman rank correlation. 
+
+              
+	

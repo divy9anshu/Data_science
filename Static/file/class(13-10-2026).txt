@@ -1,0 +1,110 @@
+Statistics:
+-it is a way of a problem with the help of data.
+ex:
+     amazon having a 10 crore customer --->total number 
+	       of datapoints--->population
+	 
+	 how many customers are statified with there services.
+	  we are randomly taking 5000 customer from the population  
+	 SRS-->simple random sampling 
+	  1.what is the average rating 
+	  2.what will be the avg delivery time 
+	  3.most ordered customers etc
+ conclusion:
+    the delivery of a product which is reacg in 2 days  
+	the have given  rating 4.5 ,if it took more than  2 days 
+	avg rating 3.5
+	
+ex:
+   Netflix---->introduced a new inteface to the customer 
+     50000 people:
+	 group1----->25k --->old interface----->50min
+	 group2----->25k----->new interface---->65min 
+	 diff=65-50=15min 
+	 can we conclude the new interface is better than old  
+	 interface.?
+	 no
+	Test statistics=diff=65-50=15min 
+	hypothessis testing. 
+Data types in statsitics:
+-we are having two dta types in statsitics:
+    1.Numerical data--->it dealing with a number
+	2.categorical data--->it deling with a category or  
+	                      group  
+1.Numerical data-numerical data is classified into two types.
+    1.Discrete data :
+	-if we convert a data into a fraction and it is not at  
+	making any sense that data we called it as discrete data.
+	ex:
+	   I have 2.5 cars ---->
+	   no of cars 
+	   nof of students in the class etc
+	-Discrete data is a finite:
+	 countable 
+	2.continuous data
+	-if we convert a data into fraction it will still make a 
+	sense that data we called it as continuous data.
+	ex:height=184cm 
+	         =184.22cm 
+	   weights=74kg 
+	          =74.33 kg
+	-continuous data is infinately countable.
+    -it is a infinite range but there is a one to one 
+	relationship possible. 
+   N={1,2,3,4,---------inf} 
+   E={2,4,6,8----------inf} 
+   ex:
+     number of orders per month in amazon. 
+	 delivery time --->continus data---> 
+	 {2,2.5,1.5---------}  
+3.Interval data: subjective data. 
+    compnay---->product --->give the rating out of 10
+	  person1---->7/10 
+	  person2---->7/10 
+	liberal --->casually 
+	conservative--> 
+	tempearture-------->16C 
+	   person1---->UAE ---->cold
+	   person2 --->antartica--->normal 
+	ex:
+	  I prefer whisky over rum--> 
+4.Ratio:objective data--->absolute value:
+    distance=100km 
+	weight=78kg 
+categorical data:
+-it deals with a category or groups.
+-categorical data are classified into two types:
+  1.Nominal Data  :
+  -it is used for labeling 
+  -it wont have nay natural order 
+  ex:
+     Gender---->nominal data -->Male ?female
+	 martial status--->maried/unmaried 
+	 names----->kiran
+  2.Ordinal data :
+  -nomial data with a natural order.
+  ex:
+     education--->Graduate,postgraduate,phd 
+	 days n a week---> 
+1.iris--->
+2.laptop_data--->
+3.loan 
+4.
+There are two types of statsics:
+1.Descriptive stats :
+   -what already happened with a data 
+     1.decribe a data 
+	 2.data visualization etc.
+ex:  measures of central tendencies 
+     measures of disperssion 
+	 sampling etc.
+2.Inferential stats :
+ based on the sample data we are making a conclusion about  
+ the population.
+ ex:confidence interval 
+    bootstrapping  
+	hypothesis etc 
+
+	
+
+	 
