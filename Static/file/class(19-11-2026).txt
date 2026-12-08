@@ -1,0 +1,99 @@
+Chi square Test:
+-chi square test is used find the significant realtionship 
+between two categorical variables we required a chi-sqaure test.
+-it will take decesion based on the observed value and  
+exprected value.
+ex:
+   tossing a fair coin 100 times (unbiased) 
+   expected value 
+     head=50 
+	 tail=50
+   observed values 
+     head=45 
+	 tail=55 
+ex:Gender is associated with a purchasing a product.
+-we required a contingency matrix for both observed and 
+expected value.
+ let we are having a dat a of 200 customers
+   Gender       Purchased       Not purchased 
+   Male          40               60 
+   Female        30               70
+  observed contingency matrix 
+Test statsitics:
+                 n
+  chi_square= summation  ((observed_i)-(Expectd_i))**2/(Expectd_i)
+                i=1
+
+Defined a hypothesis:
+ H0:There is no significant difference between two categorical
+    variable (Indepenedent)
+ H1:There is significant difference between two categorical
+    variable (depenedent) 
+
+computing expected contingency matrix:
+ Gender       Purchased       Not purchased   row-wise_total
+   Male          40               60               100
+   Female        30               70               100
+ column_wise     70               130          GT  200 
+ 
+ Expected_value= ((rowise_total)*(columwise_total))/GT 
+ 
+ male+purchased 
+  
+    E=((100)*(70))/200 =35
+	
+ male+Not purchased 
+ 
+    E=((100)*(130))/200 =65
+	
+ female+purchased 
+ 
+    E=((100)*(70))/200 =35
+	
+ female+not purchased 
+   
+    E=((100)*(130))/200=65 
+	
+expected matrix 
+
+    Gender         Purcahsed   Not purchased 
+	 Male            35            65 
+	 female          35            65 
+	 
+Test statsitics:
+                 n
+  chi_square= summation  ((observed_i)-(Expectd_i))**2/(Expectd_i)
+                i=1
+				        Observed      expected    result   
+    
+	male+purchased        40            35        0.714
+	
+	male+not purchased    60            65        0.384
+	
+	female+purchased      30            35        0.714
+	
+	female+not purchased  70            65        0.384
+	
+	chi_square_value=0.714+0.384+0.714+0.384=2.196
+	
+degree of freedom:
+  dof=(no_of_rows-1)*(no_of_columns-1) 
+      =(2-1)*(2-1)=1 
+critical value:
+ significance level=alpha=5% =3.841 
+ 
+ if chi_square >critical value:
+     H0 is rejected 
+ else:
+     H0 is accpeted 
+	 
+	 2.196>3.841  -->False: 
+	   H0 is accpeted-->
+	there is significant diff between gender and prchasing producct.
+	
+syntax:
+  from scipy stats import chi2_contingency 
+  chi_square,p,dof,expected =chi2_contingency (observed matrix)
+    
+  
+	

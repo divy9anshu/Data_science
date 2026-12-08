@@ -1,0 +1,115 @@
+Chi square Test:
+given:
+    Observed matrix 
+step1:
+     row_sum=0 
+	 col_sum=0 
+	 Grand total=0 
+	 
+step2:
+    expected matrix= ((row_sum)*(col_sum))/GT 
+
+step3:
+    Test statistics:
+	       (O-E)**2 /E 
+step4:
+     dof=(no of rows -1) *(no of columns-1) 
+	 
+step5:
+     critial value --->5% based DF 
+	 dictionary--->5% --->
+	   1
+	   2
+	   3
+	   --
+	   10 
+step6:
+    chi_Squarse>cv  --->H0 is rejected 
+	              else-->H0 is accpeted.
+				  
+Annova Test :(Analysis of variance):
+-one column will be a numerical 
+-another columns will be a categorical
+-ther are two types annova test:
+ 1.one way Annova 
+ 2.Two way Annova
+-when we are having more than two group and we need to find the  
+diff in mean,variance etc then we wil use one way annova
+   sample1      sample2 
+   
+   
+   
+   -is there diff in the mean of sample1 and sample2 
+   -is there diff in the variance of sample1 and sample2
+ let  
+     Group1     Group2    Group3 
+	  20          30         40 
+	  15          25         40 
+	  45          35         45 
+	H0-->all groups are having a same mean 
+	H1-->atleast one group is having differnt mean
+Step:1 compute each group mean 
+       group1_mean= (20+15+45)/3
+	   group2_mean= (30+25+35)/3
+	   group3_maen= (40+40+45)/3 
+	   
+Step:2compute overall mean of entire data (x-bar) 
+    data=20,15,45,30,25,35,40,40,45 
+	n=9 
+	X_bar=sum(20,15,45,30,25,35,40,40,45)/n 
+
+Step:3 between group sum of squares:
+              n
+       SSB=summation ni*(sample_mean -X_bar)**2
+	         i=1
+n->no of elements in each group
+   G1:
+        a1=3*(group1_mean-X_bar)**2 
+		a2=3*(group2_mean-X_bar)**2 
+		a3=3*(group3_mean-X_bar)**2 
+	SSB=a1+a2+a3 
+	
+step-4:within group sum of squares
+             n
+     SSW=summation(xi-Group_mean)**2
+	       i
+     Compute for each group and sum it.
+	 G1:[20,15,45]
+	   SSW1=(20-group1_mean)**2 + (15-group1_mean)**2+ 
+	          (45-group1_mean)**2 
+	 G2=[30,25,35]
+	   SSW2=(30-group2_mean)**2+(25-group2_mean)**2+ 
+	          (35-group2_mean)**2
+	 G3=[40,40,45]
+	 SSW3=(40-group3_mean)**2+(40-group3_mean)**2+ 
+	          (45-group3_mean)**2 
+			  
+	SSW=SSW1+SSW2+SSW3 
+	
+Step5:degree of freedom :k=no of element in group
+      Df_between=k-1
+      Df_within=N-k
+	  N=no of data points=9 
+	  Df_between=3-1=2 
+	  Df_within=9-3=6 
+	  
+Step:6 mean squares
+		MSB=SSB/df_between
+		MSW=SSW/ Df_within 
+		
+step7: F_statsitics=MSB/MSW  
+
+step8:Alpha=0.05 with df(Df_between, Df_within) 
+      0.05 (2,6)-->5.14-->CV 
+	  
+step9:if F_statsitics>CV:
+          H0 is rejected 
+	  else:
+	      H0 is accepted.
+
+	  
+	  
+
+	   
+
+

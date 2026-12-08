@@ -1,0 +1,103 @@
+Linear Algebra:
+vector multiplication:
+1.scalar multiplication 
+2.Dot product
+3.cross product 
+
+let v1 and v2 ay two vectors 
+v1.v2=|v1||v2|cos(theta) 
+
+why we are using a cos in dot product?
+
+projection of a vector:
+projection of a vector v1 on v2=d=v1cos(theta) 
+
+note:
+    v1.v2=|v1||v2|cos(theta) 
+	
+	(v1.v2)/|v2|=|v1|cos(theta)  
+	
+	projection of v1 on v2=(v1.v2)/|v2|
+	
+Unit vector:
+-unit vector is a vector whose direction is same as the  
+original vector.
+-magnetude of a unit vector is 1.
+-unit vector decide the direction of original vector.
+  
+  a_cap=a/|a|
+  
+  a_cap and a is having same direction. 
+  
+cross product:
+ v1*v2=|v1|.|v2| sin(theta) 
+ 
+Surfaces:
+Line:
+2D Plane:
+ equation of a line:slope intercept form 
+    y=mx+c 
+	y--->dependent 
+	x--->independent 
+	c--->y-itercept--->at which point line touces to the y-axis 
+	m--->slope 
+slope=tan(theta)  
+theta--->angle of inclination
+-the smallest non negative angle made by a line with a positive 
+direction of x-axis.
+slope two point form:
+   m=(y2-y1)/(x2-x1) 
+   m=change in y /change in x 
+   m=Dy-Dx 
+   m=dy/dx 
+General form of equation of line:
+ ax+by+c=0 
+ 
+another form of equation 
+  w0+w1x1+w2x2=0
+ 
+3D---->Plane 
+equation of a plane:
+  ax+by+cz+d=0 
+ w0+w1x1+w2x2+w3x3=0
+ 
+nD---->Hyperplane:
+ w0+w1x1+w2x2+-------wnxn=0 
+       n
+ w0+summation wi*xi =0 
+      i=1
+  assumption: 
+ if the line passing through origin-->w1x1+w2x2=0 
+ if the plane is passing through origin-->
+    w1x1+w2x2+-------wnxn=0 
+	wTx=0
+	
+	considering w and x as vector 
+	wTx=0--->w.x=0 --->
+	w.x=0-->|w|.|x|cos(theta)=0 
+	theta=90 
+ plane is represented by pi 
+ assumption-->wTx=0 
+    w_capTx=0  
+distance of a point from a plane:
+distance of p from plane= w.p/|w| 
+if the w is a unit vector-->d=w.p  
+proof--->you explore 
+ p--->is above the plane 
+ 
+ p'--->below the plane 
+ 
+ distance(p from plane)=w.p/|w| --->+ve-->angle between  
+    w and p will be less than 90  
+ distance(p' form plane)=w.p'/|w|--->-ve--->angle between 
+  w and p' will be greater than 90 
+if the points are above the plane:then for that point 
+   wTx>0 
+if the points are below the plane:then for that points 
+   wTx<0  
+
+if the plane is not passing thorugh the origin:
+   wTx+w0=0 
+   
+ 
+   
